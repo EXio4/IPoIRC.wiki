@@ -12,17 +12,11 @@
 
 * this would allow to play with multiple schedulers without having to touch user-code
 
-[ ] Module architecture
+[H] Module architecture
 
 * factor out the "module independent behavior" for/of tun and irc
 
-* it should allow to
-
-  1. reduce the need for threading (doing a select() internally, maybe)
-
-    * should work out details for things like IRC, which need their own loops and sockets and things
-
-  2. debug things "easily"
+  * Tun has been split out, so it's a start, IRC/Chat is .. kinda complicated-ish
 
 * tun with dummy chat modules, or test things with multiple "chats" and dummy local modules
 
